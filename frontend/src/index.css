@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-secondary-900 font-sans antialiased selection:bg-primary-600 selection:text-white;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display font-bold tracking-tight text-secondary-950;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-secondary-900 text-white px-8 py-3 rounded-full font-medium transition-all duration-300 hover:bg-black hover:scale-105 active:scale-95 flex items-center justify-center;
+  }
+
+  .btn-accent {
+    @apply bg-accent text-white px-8 py-3 rounded-full font-medium transition-all duration-300 hover:bg-accent-light hover:scale-105 flex items-center justify-center;
+  }
+
+  .nav-link {
+    @apply text-sm font-semibold uppercase tracking-widest text-secondary-900 hover:text-primary-600 transition-colors duration-200 whitespace-nowrap px-3 py-2;
+  }
+
+  .search-glow {
+    @apply bg-secondary-50 border-none rounded-lg flex items-center px-4 py-2 focus-within:ring-2 focus-within:ring-primary-500/20 transition-all duration-300;
+  }
+
+  .category-circle {
+    @apply w-20 h-20 sm:w-28 sm:h-28 rounded-full bg-secondary-50 flex items-center justify-center overflow-hidden transition-all duration-300 hover:shadow-premium hover:-translate-y-2 cursor-pointer;
+  }
+
+  .card-wishlist {
+    @apply absolute top-3 right-3 w-8 h-8 bg-white/80 backdrop-blur-sm rounded-full flex items-center justify-center text-secondary-400 hover:text-accent transition-all duration-300 z-10;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary-600 to-primary-400;
+  }
+
+  .glass {
+    @apply bg-white/70 backdrop-blur-lg border border-white/20;
+  }
+}
